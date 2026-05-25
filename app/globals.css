@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ */
+/* Custom styles ported from the Google Stitch export                  */
+/* ------------------------------------------------------------------ */
+
+/*
+ * Material Symbols icon class.
+ * The Google Fonts `css2` endpoint only ships the @font-face rule, so the
+ * icon class must be declared here for icons to render on every page.
+ */
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.ai-gradient-button {
+  background: linear-gradient(135deg, #3525cd 0%, #006591 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.ai-glow {
+  box-shadow: 0 0 20px rgba(53, 37, 205, 0.1),
+    0 0 40px rgba(0, 101, 145, 0.05);
+}
+
+.mesh-bg {
+  background-color: #f8f9ff;
+  background-image: radial-gradient(
+      at 0% 0%,
+      rgba(53, 37, 205, 0.05) 0px,
+      transparent 50%
+    ),
+    radial-gradient(at 100% 100%, rgba(0, 101, 145, 0.05) 0px, transparent 50%);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+}
+
+/* Scroll-reveal animation (driven by IntersectionObserver in React) */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
