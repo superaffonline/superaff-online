@@ -3,11 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-/* Top navigation links. `href` maps to a real page route. */
 const NAV_LINKS = [
-  { label: "Product", href: "/" },
-  { label: "Features", href: "/features" },
-  { label: "Pricing", href: "/pricing" },
+  { label: "Platform", href: "/" },
+  { label: "Capabilities", href: "/features" },
+  { label: "Solutions", href: "/pricing" },
 ];
 
 export default function Navbar() {
@@ -17,10 +16,7 @@ export default function Navbar() {
     <nav className="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
       <div className="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max-width mx-auto">
         <div className="flex items-center gap-8">
-          <Link
-            href="/"
-            className="font-headline-md text-headline-md font-bold text-primary"
-          >
+          <Link href="/" className="font-headline-md text-headline-md font-bold text-primary">
             Affiliate.ai
           </Link>
           <div className="hidden md:flex items-center gap-6">
@@ -43,18 +39,12 @@ export default function Navbar() {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <button
-            type="button"
-            className="hidden sm:block font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low px-4 py-2 rounded-lg transition-all"
-          >
-            Login
-          </button>
-          <button
-            type="button"
-            className="bg-primary text-on-primary font-label-md text-label-md px-6 py-2.5 rounded-xl ai-gradient-button hover:opacity-90 transition-all"
-          >
-            Get Started
-          </button>
+          <a href="/#lead-form" className="hidden sm:block font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low px-4 py-2 rounded-lg transition-all">
+            Talk to an Expert
+          </a>
+          <a href="/#lead-form" className="bg-primary text-on-primary font-label-md text-label-md px-6 py-2.5 rounded-xl ai-gradient-button hover:opacity-90 transition-all">
+            Request a Consultation
+          </a>
         </div>
       </div>
     </nav>

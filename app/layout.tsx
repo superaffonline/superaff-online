@@ -4,9 +4,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Affiliate.ai | Precision Intelligence for Affiliate Growth",
+  title: "Affiliate.ai | Intelligent Affiliate Management & Attribution Platform",
   description:
-    "Multi-touch attribution and retention tracking designed for the modern affiliate operator.",
+    "Affiliate.ai provides intelligent affiliate management technology with flexible attribution models, retention engines and customizable commission structures designed for modern operators.",
 };
 
 export default function RootLayout({
